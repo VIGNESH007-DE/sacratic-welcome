@@ -152,7 +152,7 @@
         <div class="choices-container">
             
             <!-- Socratic AI Card -->
-            <a href="#" id="socratic-ai-link" class="choice-card">
+            <a href="https://socratic-bot.vercel.app/" id="socratic-ai-link" class="choice-card">
                 <div class="icon">
                     <!-- Custom SVG for Socratic AI -->
                     <svg viewBox="0 0 200 200">
@@ -177,7 +177,7 @@
             </a>
 
             <!-- Socratic Game Card -->
-            <a href="#" id="socratic-game-link" class="choice-card">
+            <a href="https://mysteory-game.vercel.app/" id="socratic-game-link" class="choice-card">
                 <div class="icon">
                     <!-- NEW Custom SVG for Socratic Game -->
                     <svg viewBox="0 0 200 200">
@@ -213,25 +213,8 @@
     </div>
 
     <script>
-        // You can add the links here when you're ready
-        const socraticAiLink = document.getElementById('https://socratic-bot.vercel.app/');
-        const socraticGameLink = document.getElementById('https://mysteory-game.vercel.app/');
-
-        // Example links:
-        // socraticAiLink.href = 'YOUR_SOCRATIC_AI_URL';
-        // socraticGameLink.href = 'YOUR_SOCRATIC_GAME_URL';
-
-        socraticAiLink.addEventListener('click', (e) => {
-            e.preventDefault(); // Prevents navigation for now
-            alert("Redirecting to Socratic AI...");
-            // window.location.href = socraticAiLink.href;
-        });
-
-        socraticGameLink.addEventListener('click', (e) => {
-            e.preventDefault(); // Prevents navigation for now
-            alert("Redirecting to Socratic Game...");
-            // window.location.href = socraticGameLink.href;
-        });
+        // Links are now directly in the HTML 'href' attribute.
+        // No JavaScript is needed for redirection.
     </script>
 </body>
 </html>
